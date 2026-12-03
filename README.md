@@ -148,14 +148,6 @@ I also enjoy working on various projects to explore different concepts and techn
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=youssef-fned&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=youssef-fned&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, exchanging ideas, and collaborating on interesting projects.
